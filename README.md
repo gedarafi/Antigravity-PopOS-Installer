@@ -1,6 +1,6 @@
 # Antigravity Installation Guide
 
-Download the official Antigravity tarball. Extract it and run:
+[Download](https://antigravity.google/download) the official Antigravity tarball. Extract it and run:
 
 ## Antigravity
 
@@ -9,6 +9,8 @@ Download the official Antigravity tarball. Extract it and run:
 ```
 
 ## Antigravity IDE
+
+Install or update Antigravity IDE by running the following commands:
 
 ```sh
 chmod +x install-antigravity-ide.sh
